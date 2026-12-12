@@ -1,11 +1,10 @@
 {
   "origins": [
-    "http://localhost:4321",
-    "http://localhost:3000",
     "http://127.0.0.1:8788",
     "https://appliedaihub.org"
   ],
   "originsRegex": [
-    "^http://localhost:\\d+$"
+    "^http://localhost:\\d+$",
+    "^https://[a-z0-9-]+\\.appliedai\\.pages\\.dev$"
   ]
 }
